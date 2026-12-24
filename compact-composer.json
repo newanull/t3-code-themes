@@ -1,0 +1,47 @@
+{
+  "name": "Compact Composer",
+  "appearance": "light",
+  "canvas": "#ffffff",
+  "accent": "#18181b",
+  "colors": {
+    "accent": "#18181b",
+    "accentForeground": "#ffffff",
+    "accentSurface": "#f4f4f5",
+    "accentSurfaceForeground": "#18181b",
+    "border": "#e4e4e7",
+    "canvas": "#ffffff",
+    "chrome": "#fafafa",
+    "input": "#ffffff",
+    "messageSurface": "#f4f4f5",
+    "muted": "#f4f4f5",
+    "secondary": "#f4f4f5",
+    "sidebar": "#fafafa",
+    "sidebarBorder": "#e4e4e7",
+    "surface": "#ffffff",
+    "surfaceOverlay": "#ffffff",
+    "surfaceRaised": "#ffffff",
+    "toolbar": "#ffffff"
+  },
+  "variants": {
+    "dark": {
+      "accent": "#fafafa",
+      "accentForeground": "#09090b",
+      "accentSurface": "#27272a",
+      "accentSurfaceForeground": "#fafafa",
+      "border": "#27272a",
+      "canvas": "#09090b",
+      "chrome": "#09090b",
+      "input": "#111113",
+      "messageSurface": "#18181b",
+      "muted": "#18181b",
+      "secondary": "#18181b",
+      "sidebar": "#09090b",
+      "sidebarBorder": "#27272a",
+      "surface": "#111113",
+      "surfaceOverlay": "#18181b",
+      "surfaceRaised": "#18181b",
+      "toolbar": "#09090b"
+    }
+  },
+  "css": "/* === Compact Single-Row Composer === */\n/* Inline attachment buttons belong to the editor, not the toolbar. */\n[data-chat-composer-form]:has(.composer-tiptap):has(button:not(.composer-tiptap *)),\n[data-slot=\"composer-host\"]:has(.composer-tiptap):has(button:not(.composer-tiptap *)),\n[data-chat-composer-form] div:has(.composer-tiptap):has(button:not(.composer-tiptap *)),\n[data-slot=\"composer-host\"] div:has(.composer-tiptap):has(button:not(.composer-tiptap *)) {\n  display: flex !important;\n  flex-direction: row !important;\n  flex-wrap: wrap !important;\n  align-items: center !important;\n  column-gap: 8px !important;\n  row-gap: 4px !important;\n  min-height: 0 !important;\n  padding-top: 1px !important;\n  padding-bottom: 1px !important;\n  width: 100% !important;\n}\n\n[data-slot=\"composer-host\"] {\n  padding-left: 8px !important;\n  padding-right: 8px !important;\n}\n\n[data-chat-composer-form] div:has(.composer-tiptap):not(:has(button:not(.composer-tiptap *))),\n[data-slot=\"composer-host\"] div:has(.composer-tiptap):not(:has(button:not(.composer-tiptap *))),\n.composer-tiptap {\n  order: 2 !important;\n  flex: 1 1 0% !important;\n  min-width: 120px !important;\n  min-height: 0 !important;\n  width: auto !important;\n  padding-top: 0 !important;\n  padding-bottom: 0 !important;\n  padding-left: 0 !important;\n  padding-right: 0 !important;\n  margin-top: 0 !important;\n  margin-bottom: 0 !important;\n}\n\n[data-chat-composer-form]:has(.composer-tiptap):has(button:not(.composer-tiptap *)) > :has(button:not(.composer-tiptap *)):not(:has(.composer-tiptap)):last-child,\n[data-slot=\"composer-host\"]:has(.composer-tiptap):has(button:not(.composer-tiptap *)) > :has(button:not(.composer-tiptap *)):not(:has(.composer-tiptap)):last-child,\n[data-chat-composer-form] div:has(.composer-tiptap):has(button:not(.composer-tiptap *)) > :has(button:not(.composer-tiptap *)):not(:has(.composer-tiptap)):last-child,\n[data-slot=\"composer-host\"] div:has(.composer-tiptap):has(button:not(.composer-tiptap *)) > :has(button:not(.composer-tiptap *)):not(:has(.composer-tiptap)):last-child {\n  display: contents !important;\n}\n\n[data-chat-composer-form]:has(.composer-tiptap):has(button:not(.composer-tiptap *)) > :has(button:not(.composer-tiptap *)):not(:has(.composer-tiptap)):last-child > :first-child,\n[data-slot=\"composer-host\"]:has(.composer-tiptap):has(button:not(.composer-tiptap *)) > :has(button:not(.composer-tiptap *)):not(:has(.composer-tiptap)):last-child > :first-child,\n[data-chat-composer-form] div:has(.composer-tiptap):has(button:not(.composer-tiptap *)) > :has(button:not(.composer-tiptap *)):not(:has(.composer-tiptap)):last-child > :first-child,\n[data-slot=\"composer-host\"] div:has(.composer-tiptap):has(button:not(.composer-tiptap *)) > :has(button:not(.composer-tiptap *)):not(:has(.composer-tiptap)):last-child > :first-child {\n  order: 1 !important;\n  flex: 0 0 auto !important;\n  padding-top: 0 !important;\n  padding-bottom: 0 !important;\n  margin: 0 !important;\n}\n\n[data-chat-composer-form]:has(.composer-tiptap):has(button:not(.composer-tiptap *)) > :has(button:not(.composer-tiptap *)):not(:has(.composer-tiptap)):last-child > :last-child,\n[data-slot=\"composer-host\"]:has(.composer-tiptap):has(button:not(.composer-tiptap *)) > :has(button:not(.composer-tiptap *)):not(:has(.composer-tiptap)):last-child > :last-child,\n[data-chat-composer-form] div:has(.composer-tiptap):has(button:not(.composer-tiptap *)) > :has(button:not(.composer-tiptap *)):not(:has(.composer-tiptap)):last-child > :last-child,\n[data-slot=\"composer-host\"] div:has(.composer-tiptap):has(button:not(.composer-tiptap *)) > :has(button:not(.composer-tiptap *)):not(:has(.composer-tiptap)):last-child > :last-child {\n  order: 3 !important;\n  flex: 0 0 auto !important;\n  padding-top: 0 !important;\n  padding-bottom: 0 !important;\n  margin: 0 !important;\n}\n\n[data-chat-composer-form] div:has(.composer-tiptap):has(button:not(.composer-tiptap *)) > :has(button:not(.composer-tiptap *)):not(:has(.composer-tiptap)):last-child > :not(:first-child):not(:last-child):empty,\n[data-slot=\"composer-host\"] div:has(.composer-tiptap):has(button:not(.composer-tiptap *)) > :has(button:not(.composer-tiptap *)):not(:has(.composer-tiptap)):last-child > :not(:first-child):not(:last-child):empty {\n  display: none !important;\n}\n\n[data-chat-composer-form] div:has(.composer-tiptap):has(button:not(.composer-tiptap *)) > :not(:has(.composer-tiptap)):not(:last-child),\n[data-slot=\"composer-host\"] div:has(.composer-tiptap):has(button:not(.composer-tiptap *)) > :not(:has(.composer-tiptap)):not(:last-child) {\n  flex: 0 0 100% !important;\n  order: 0 !important;\n}\n\n.composer-tiptap,\n.composer-tiptap .ProseMirror,\n.composer-tiptap [contenteditable=\"true\"] {\n  min-height: 24px !important;\n  padding: 1px 0 !important;\n  margin: 0 !important;\n  line-height: 20px !important;\n}\n\n.composer-tiptap p {\n  margin: 0 !important;\n}\n\n[data-chat-composer-form] button:not(.composer-tiptap *),\n[data-slot=\"composer-host\"] button:not(.composer-tiptap *),\n[data-slot=\"composer-host\"] [data-slot=\"button\"]:not(.composer-tiptap *) {\n  height: 26px !important;\n  min-height: 26px !important;\n  padding-top: 0 !important;\n  padding-bottom: 0 !important;\n}\n\n[data-chat-composer-form] button:not(.composer-tiptap *)[type=\"submit\"],\n[data-slot=\"composer-host\"] button:not(.composer-tiptap *)[type=\"submit\"],\n[data-chat-composer-form] button:not(.composer-tiptap *):has(> svg:only-child),\n[data-slot=\"composer-host\"] button:not(.composer-tiptap *):has(> svg:only-child) {\n  width: 26px !important;\n  padding-left: 0 !important;\n  padding-right: 0 !important;\n}\n\n/* === Ultra-Compact Sidebar Only (Main Chat Text Unchanged) === */\n[data-slot=\"sidebar\"] {\n  font-size: 13px !important;\n}\n\n[data-slot=\"sidebar\"] :is(button, a, input, span, p) {\n  font-size: 13px !important;\n  line-height: 1.2 !important;\n}\n\n[data-slot=\"sidebar\"] :has(> [data-thread-item]) {\n  column-gap: 1px !important;\n  row-gap: 0 !important;\n}\n\n[data-slot=\"sidebar\"] [data-thread-item] {\n  min-height: 0 !important;\n  height: auto !important;\n  padding-top: 0 !important;\n  padding-bottom: 0 !important;\n  padding-left: 8px !important;\n  padding-right: 6px !important;\n  margin-top: 0 !important;\n  margin-bottom: 0 !important;\n}\n\n[data-slot=\"sidebar\"] [data-thread-item] + [data-thread-item] {\n  margin-top: 0.5px !important;\n}\n\n[data-slot=\"sidebar\"] [data-thread-item] :is(div, a, button) {\n  min-height: 0 !important;\n  height: auto !important;\n  padding-top: 0 !important;\n  padding-bottom: 0 !important;\n  padding-left: 0 !important;\n  margin-top: 0 !important;\n  margin-bottom: 0 !important;\n}\n\n/* Keep the vertical padding inside the clickable row background. */\n[data-slot=\"sidebar\"] [data-thread-item] [data-sidebar-row][role=\"button\"] {\n  padding-left: 6px !important;\n  padding-top: 3px !important;\n  padding-bottom: 3px !important;\n}\n\n[data-slot=\"sidebar\"] [data-thread-item] time {\n  font-size: 11px !important;\n}\n\n[data-slot=\"sidebar\"] [data-thread-item] svg.lucide {\n  width: 12px !important;\n  height: 12px !important;\n}\n\n[data-slot=\"sidebar\"] button,\n[data-slot=\"sidebar\"] [data-slot=\"button\"] {\n  min-height: 0 !important;\n  padding-top: 1.5px !important;\n  padding-bottom: 1.5px !important;\n}\n\n[data-slot=\"sidebar\"] input,\n[data-slot=\"sidebar\"] [data-slot=\"input\"] {\n  height: 24px !important;\n  min-height: 24px !important;\n  padding-top: 1px !important;\n  padding-bottom: 1px !important;\n}\n\n[data-slot=\"sidebar\"] [data-slot=\"project-monogram\"] {\n  width: 14px !important;\n  height: 14px !important;\n}\n\n[data-slot=\"sidebar\"] svg.lucide {\n  width: 13px !important;\n  height: 13px !important;\n}\n\n/* Reduce the gap from the last conversation to the next project heading. */\n[data-slot=\"sidebar\"] [data-thread-item] + li:has(> button[data-project-folder]) {\n  margin-top: 2px !important;\n}\n\n[data-slot=\"sidebar\"] li:has(> button[data-project-folder]) + li:has(> button[data-project-folder]) {\n  margin-top: 6px !important;\n}\n"
+}
