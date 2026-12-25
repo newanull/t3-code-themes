@@ -5,7 +5,7 @@ Custom [T3 Code](https://github.com/pingdotgg/t3code) theme configurations.
 ## Themes
 
 - `compact-composer.json`: **Compact Composer** — single-row compact composer and ultra-compact sidebar styling (supports light & dark variants).
-- `compact-composer-glm.json`: **Compact Composer · GLM** — extends Compact Composer with GLM monthly quota card styling and a custom GLM relay provider icon badge.
+- `compact-composer-glm.json`: **Compact Composer · GLM** — extends Compact Composer with GLM monthly quota card styling, a custom GLM relay provider icon badge, and a custom DeepSeek provider icon.
 
 ## Usage
 
